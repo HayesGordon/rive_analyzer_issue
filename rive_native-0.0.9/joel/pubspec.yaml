@@ -1,0 +1,27 @@
+name: joel
+description: A sample game demonstrating the Rive Renderer
+publish_to: "none"
+
+version: 1.0.8
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  rive_native: 0.0.8 # We pin this version otherwise it $%^&# up the Dart analysis server
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
